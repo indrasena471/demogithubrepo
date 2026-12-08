@@ -1,11 +1,25 @@
 name: Hello
 on: workflow_dispatch
 jobs:
-  hello :
+  build :
     runs-on: ubuntu-latest
     steps:
       - name: hello indra
         run: |
-         echo "Hello Github"
-         echo "hello Github Actions"
+         echo "Hello duild"
+
+  test :
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello indra
+        run: |
+         echo "Hello test"
+
+  deploy :
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello indra
+        run: |
+         echo "Hello deploy"
+
         
