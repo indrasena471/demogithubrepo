@@ -12,5 +12,10 @@ jobs:
       - name: hello indra
         run: |
          echo "Hello duild"
-
+  test :
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello indra
+        run: |
+         echo "Hello test"
         
